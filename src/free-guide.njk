@@ -1,0 +1,45 @@
+---
+layout: layouts/base.njk
+title: "Free Guide: 5 Practices to Restore Connection in Your Marriage · Aubert Bastiat"
+description: "Simple daily practices to move from distance and defensiveness back into presence, trust, and intimacy. A free guide from Aubert Bastiat."
+ogImage: "family-lake-hq-1600.webp"
+permalink: /free-guide/
+---
+{% from "macros.njk" import picture %}
+
+<section class="hero">
+  <div class="wrap hero__grid">
+    <div>
+      <p class="eyebrow">A free guide from Aubert</p>
+      <h1>5 Practices to Restore Connection <em>in Your Marriage</em></h1>
+      <p class="lede">Simple daily practices to move from distance and defensiveness back into presence, trust, and intimacy, drawn from the same foundations I use with the men, women, and couples I mentor.</p>
+      <ul class="check-list" style="margin:0 0 2rem">
+        <li>Regulate before you relate, so hard conversations finally go well</li>
+        <li>The ten-minute presence ritual that brings couples back into the same moment</li>
+        <li>How to repair after a fight quickly, cleanly, and without keeping score</li>
+        <li>Speaking needs instead of blame, and hearing the need underneath</li>
+        <li>Restoring polarity and attraction through true appreciation</li>
+      </ul>
+      <form class="guide-form" action="https://app.kit.com/forms/9772753/subscriptions" method="post">
+        <label class="sr-only" for="g-name">First name</label>
+        <input class="rq-input" id="g-name" type="text" name="fields[first_name]" placeholder="First name" autocomplete="given-name" required>
+        <label class="sr-only" for="g-email">Email</label>
+        <input class="rq-input" id="g-email" type="email" name="email_address" placeholder="Email address" autocomplete="email" required>
+        <button type="submit" class="btn">Send Me the Guide</button>
+      </form>
+      <p class="muted" style="font-size:.85rem;margin-top:.8rem">No spam, ever. Unsubscribe anytime.</p>
+    </div>
+    <figure class="hero__media" style="margin:0">
+      {{ picture("family-lake-hq", [640, 960, 1600], "Aubert with his wife and sons beside a lake", "(min-width: 960px) 46vw, 100vw", true, "50% 45%") | safe }}
+    </figure>
+  </div>
+</section>
+
+<section class="section section--paper">
+  <div class="wrap center reveal">
+    <p class="eyebrow">Prefer to see where you stand first?</p>
+    <h2>Take the Root Pattern Diagnostic.</h2>
+    <p class="lede">Twelve honest questions reveal which pattern is quietly running your marriage. Three minutes, completely private.</p>
+    <div class="btn-row" style="justify-content:center;margin-top:2rem"><a class="btn" href="/quiz">Take the Diagnostic</a></div>
+  </div>
+</section>

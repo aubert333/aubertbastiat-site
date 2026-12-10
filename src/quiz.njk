@@ -1,0 +1,152 @@
+---
+layout: layouts/base.njk
+title: "The Root Pattern Diagnostic | Free 3-Minute Marriage Assessment · Aubert Bastiat"
+description: "Twelve honest questions reveal which root pattern is quietly running your marriage, and what actually shifts it. Free, private, three minutes."
+ogImage: "couple-1179.webp"
+permalink: /quiz/
+---
+<section class="section section--paper anchor-offset" id="quiz" style="min-height:70vh">
+  <div class="wrap--narrow">
+    <div class="quiz-card">
+
+      <div id="rq-intro">
+        <p class="eyebrow">A free, private diagnostic · 3 minutes</p>
+        <h1>The Root Pattern <em>Diagnostic</em></h1>
+        <p class="lede" style="font-family:var(--serif);font-style:italic">Which root pattern is quietly running your marriage?</p>
+        <p>The distance, the repeating argument, the flatness: they aren't random. They follow patterns learned long before your marriage began. Twelve honest questions will show you which pattern is strongest in your relationship right now, and what actually shifts it.</p>
+        <p class="muted">Answer honestly. Nobody sees your answers but you.</p>
+        <div class="btn-row" style="justify-content:center;margin-top:2rem"><button class="btn" type="button" onclick="rqStart()">Begin</button></div>
+      </div>
+
+      <div id="rq-quiz" class="rq-hide">
+        <div class="rq-bar"><span id="rq-prog"></span></div>
+        <h2 id="rq-q"></h2>
+        <div id="rq-opts"></div>
+        <p class="muted rq-count" id="rq-count"></p>
+      </div>
+
+      <div id="rq-gate" class="rq-hide">
+        <p class="eyebrow">One last step</p>
+        <h2>Your results are ready.</h2>
+        <p>Enter your name and email and I'll show you your root pattern, and send you the free guide with the five practices that address it.</p>
+        <label class="sr-only" for="rq-name">First name</label>
+        <input class="rq-input" type="text" id="rq-name" placeholder="First name" autocomplete="given-name" required>
+        <label class="sr-only" for="rq-email">Email</label>
+        <input class="rq-input" type="email" id="rq-email" placeholder="Email address" autocomplete="email" required>
+        <div class="btn-row" style="justify-content:center;margin-top:1.4rem"><button class="btn" type="button" onclick="rqSubmit()" id="rq-sub-btn">Show My Results</button></div>
+        <p class="muted" style="font-size:.85rem;margin-top:1rem">No spam, ever. Unsubscribe anytime.</p>
+      </div>
+
+      <div id="rq-results" class="rq-hide" style="text-align:left">
+        <p class="eyebrow">Your results</p>
+        <h2 id="rq-band"></h2>
+        <p id="rq-band-desc"></p>
+        <div class="rq-pattern">
+          <p class="part__num" style="margin-bottom:.3rem">Your root pattern</p>
+          <h3 id="rq-pat-name"></h3>
+          <p id="rq-pat-desc" style="margin:0"></p>
+        </div>
+        <p id="rq-next"></p>
+        <div class="btn-row" style="margin-top:1.6rem"><a class="btn" href="/work-with-me" id="rq-cta">Find Your Path</a></div>
+        <p class="muted" style="font-size:.85rem;margin-top:1.2rem">Your full guide, <em>5 Practices to Restore Connection in Your Marriage</em>, is on its way to your inbox.</p>
+      </div>
+
+    </div>
+  </div>
+</section>
+<script>
+(function(){
+  var QS = [
+    {t:"Small disagreements escalate quickly — we start out talking about something minor and end up somewhere painful.", p:"protector"},
+    {t:"During hard conversations with my partner, I can feel my chest tighten, my jaw clench, or my thoughts speed up.", p:"protector"},
+    {t:"We spend hours in the same house but barely any minutes truly in the same moment.", p:"presence"},
+    {t:"Screens get more of my undivided attention than my partner does.", p:"presence"},
+    {t:"After a rupture, days can pass before anyone truly repairs it — if it gets repaired at all.", p:"scorekeeper"},
+    {t:"I catch myself waiting for my partner to apologize first.", p:"scorekeeper"},
+    {t:"I criticize, or go quiet, instead of directly asking for what I actually need.", p:"asker"},
+    {t:"My partner would say they don't really know what's going on inside me.", p:"asker"},
+    {t:"I can't remember the last time I offered my partner a specific appreciation, out loud.", p:"flame"},
+    {t:"The attraction between us feels dimmer than the connection we once had.", p:"flame"},
+    {t:"It feels like we've become more like roommates or co-parents than lovers.", p:null},
+    {t:"One or both of us has thought seriously about leaving.", p:null}
+  ];
+  var OPTS = [["Never",0],["Occasionally",1],["Often",2],["Almost always",3]];
+  var PATTERNS = {
+    protector: {name:"The Dysregulated Protector", desc:"Your nervous system is reading your partner as a threat before your mind gets a vote. The fights aren't about the dishes — they're two bodies protecting themselves. Until you can regulate before you relate, no communication technique will hold. This is Practice One in your guide, and it's the foundation everything else stands on."},
+    presence: {name:"The Vanishing Presence", desc:"The connection isn't broken — it's starving. Presence is the oxygen of intimacy, and it's the first thing that busyness, screens, and providing quietly consume. Ten undivided minutes a day changes more than a week of vacation. Start with Practice Two in your guide."},
+    scorekeeper: {name:"The Scorekeeper", desc:"Every couple ruptures — the health of a marriage is how fast and how cleanly you repair. Waiting for your partner to go first is how a bad night becomes a cold month. Owning your part first isn't weakness; it's leadership. Practice Three in your guide shows you exactly how."},
+    asker: {name:"The Guarded Heart", desc:"Underneath nearly every criticism — and every shutdown — is a need that doesn't know how to be expressed. Blame and silence both protect you from the vulnerability of asking, and both guarantee you won't receive. Practice Four in your guide walks you through speaking needs instead."},
+    flame: {name:"The Fading Polarity", desc:"Distance kills attraction slowly; criticism kills it fast. Appreciation — true seeing, spoken out loud — is how the current gets switched back on. Most partners are starving to be seen for what they already give. Practice Five in your guide is where you begin."}
+  };
+  var BANDS = [
+    {min:0, name:"Strong Foundation", desc:"Your marriage has real strength in it — and you clearly care enough to check. The pattern below is the one place drift shows up first for you. Tend it now, while it's small. That's what building consciously looks like."},
+    {min:10, name:"The Drift", desc:"Nothing is on fire — and that's exactly what makes this stage dangerous. The drift is quiet. It shows up as parallel lives, fewer real conversations, a slow fade of the current between you. The good news: at this stage, consistent small practices move things fast."},
+    {min:19, name:"The Established Pattern", desc:"What you're living isn't a rough patch anymore — it's a pattern, and it's running the home. You've likely tried harder conversations, date nights, promises to do better. The pattern wins because it lives underneath all of that. This is the stage where getting support stops being optional and starts being wise."},
+    {min:28, name:"The Crossroads", desc:"Be honest with yourself about what this score means: the marriage is at a crossroads. Not because love is gone — but because the pattern has been in charge for a long time. Men arrive at my door at exactly this point, and I'll tell you what I tell them: this is not the end of your story. But drifting through it is no longer an option."}
+  ];
+
+  var idx = 0, answers = [];
+  function el(id){return document.getElementById(id);}
+  function show(id){["rq-intro","rq-quiz","rq-gate","rq-results"].forEach(function(s){el(s).classList.add("rq-hide");}); el(id).classList.remove("rq-hide");}
+
+  window.rqStart = function(){ idx = 0; answers = []; show("rq-quiz"); render(); };
+
+  function render(){
+    var q = QS[idx];
+    el("rq-q").textContent = q.t;
+    el("rq-count").textContent = (idx+1) + " of " + QS.length;
+    el("rq-prog").style.width = Math.round(idx/QS.length*100) + "%";
+    var box = el("rq-opts"); box.innerHTML = "";
+    OPTS.forEach(function(o){
+      var b = document.createElement("button");
+      b.className = "rq-opt"; b.textContent = o[0];
+      b.onclick = function(){ answers.push({p:q.p, v:o[1]}); idx++; if(idx < QS.length){render();} else {show("rq-gate");} };
+      box.appendChild(b);
+    });
+  }
+
+  function score(){
+    var total = 0, per = {};
+    answers.forEach(function(a){ total += a.v; if(a.p){ per[a.p] = (per[a.p]||0) + a.v; } });
+    var band = BANDS[0];
+    BANDS.forEach(function(b){ if(total >= b.min) band = b; });
+    var topKey = "protector", topVal = -1;
+    Object.keys(PATTERNS).forEach(function(k){ if((per[k]||0) > topVal){ topVal = per[k]||0; topKey = k; } });
+    return {total: total, band: band, pattern: PATTERNS[topKey]};
+  }
+
+  window.rqSubmit = function(){
+    var name = el("rq-name").value.trim(), email = el("rq-email").value.trim();
+    if(!email || email.indexOf("@") < 1){ el("rq-email").style.borderColor = "#c0392b"; return; }
+    el("rq-sub-btn").disabled = true; el("rq-sub-btn").textContent = "One moment...";
+    var fd = new FormData();
+    fd.append("email_address", email);
+    fd.append("fields[first_name]", name);
+    var sc = score();
+    fd.append("fields[root_pattern]", sc.pattern.name);
+    fd.append("fields[diagnostic_band]", sc.band.name);
+    fetch("https://app.kit.com/forms/9777826/subscriptions", {method:"POST", body:fd, headers:{"Accept":"application/json"}})
+      .catch(function(){}).finally(function(){ showResults(); });
+  };
+
+  function showResults(){
+    var r = score();
+    el("rq-band").textContent = r.band.name;
+    el("rq-band-desc").textContent = r.band.desc;
+    el("rq-pat-name").textContent = r.pattern.name;
+    el("rq-pat-desc").textContent = r.pattern.desc;
+    var next = "";
+    if(r.total >= 19){
+      next = "Where to go from here: patterns this established shift fastest with structure and support. Private mentorship for men (Stronghold Private) or women (Sacred Reunion), The Stronghold for fathers, or Marriage Architecture for couples are built for exactly this.";
+      el("rq-cta").textContent = "Find Your Path";
+    } else {
+      next = "Where to go from here: start with the five practices in your guide, ten minutes a day, starting today. And if you want to go further, explore how we can work together.";
+      el("rq-cta").textContent = "Explore Working Together";
+    }
+    el("rq-cta").href = "/work-with-me";
+    el("rq-next").textContent = next;
+    show("rq-results");
+    window.scrollTo({top: document.getElementById("quiz").offsetTop - 80, behavior: "smooth"});
+  }
+})();
+</script>

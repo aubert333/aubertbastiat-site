@@ -1,9 +1,10 @@
 // Eleventy build for aubertbastiat.com
 // - New pages live in src/ (Nunjucks templates + shared layout)
-// - Pages not yet redesigned live untouched in legacy/ and are copied as-is
+// - legacy/ holds only old image assets from the previous site
 export default function (eleventyConfig) {
   eleventyConfig.addPassthroughCopy({ "src/static": "static" });
-  eleventyConfig.addPassthroughCopy({ "legacy": "." });
+  eleventyConfig.addPassthroughCopy({ "legacy": "." }); // old image assets kept for any external links
+  eleventyConfig.addPassthroughCopy({ "src/downloads": "downloads" });
   eleventyConfig.addPassthroughCopy({ "src/_redirects": "_redirects" });
   eleventyConfig.addPassthroughCopy({ "src/robots.txt": "robots.txt" });
   eleventyConfig.addFilter("year", () => new Date().getFullYear());

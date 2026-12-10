@@ -2,4 +2,5 @@ User-agent: *
 Allow: /
 Disallow: /downloads/
 Disallow: /free-guide/thank-you
+Disallow: /recording-sacred-masculine-and-divine-feminine
 Sitemap: https://www.aubertbastiat.com/sitemap.xml
