@@ -1,0 +1,7 @@
+{
+  // Used only if the site is deployed as a Cloudflare Worker (static assets).
+  // Cloudflare Pages ignores this file.
+  "name": "aubertbastiat-site",
+  "compatibility_date": "2026-12-01",
+  "assets": { "directory": "./_site" }
+}
