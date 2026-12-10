@@ -36,6 +36,43 @@
     } else { videos.forEach(loadWistia); }
   }
 
+  // Applications open in an on-page Tally pop-up (falls back to the normal link)
+  document.addEventListener('click', function (e) {
+    var a = e.target.closest && e.target.closest('a[href^="https://tally.so/r/"]');
+    if (!a || e.metaKey || e.ctrlKey || e.shiftKey) return;
+    if (!window.Tally || !window.Tally.openPopup) return;
+    var id = a.getAttribute('href').split('/r/')[1].split(/[?#]/)[0];
+    e.preventDefault();
+    window.Tally.openPopup(id, { layout: 'modal', width: 720, overlay: true, autoClose: 0 });
+  });
+
+  // Email signups stay on the page
+  document.querySelectorAll('form[data-kit]').forEach(function (form) {
+    form.addEventListener('submit', function (e) {
+      if (!window.fetch || !window.FormData) return;
+      e.preventDefault();
+      var btn = form.querySelector('button[type="submit"]');
+      if (btn) { btn.disabled = true; btn.dataset.label = btn.textContent; btn.textContent = 'One moment…'; }
+      fetch(form.action, { method: 'POST', body: new FormData(form), mode: 'no-cors' })
+        .catch(function () {})
+        .finally(function () {
+          var next = form.getAttribute('data-next');
+          if (next) { window.location.href = next; return; }
+          var done = document.createElement('p');
+          done.className = 'signup-done'; done.setAttribute('role', 'status');
+          done.innerHTML = '<strong>You’re in.</strong> Check your inbox for a welcome note from me.';
+          form.replaceWith(done);
+        });
+    });
+  });
+
+  // Quiet "Apply" bar on phones once the visitor scrolls past the opening
+  var bar = document.querySelector('[data-apply-bar]');
+  if (bar) {
+    var toggleBar = function () { bar.classList.toggle('is-visible', window.scrollY > window.innerHeight * 0.8); };
+    window.addEventListener('scroll', toggleBar, { passive: true }); toggleBar();
+  }
+
   var items = document.querySelectorAll('.reveal');
   if (!('IntersectionObserver' in window)) { items.forEach(function (el) { el.classList.add('is-visible'); }); return; }
   var io = new IntersectionObserver(function (entries) {

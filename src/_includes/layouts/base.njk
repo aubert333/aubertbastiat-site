@@ -29,6 +29,13 @@
     {{ content | safe }}
   </main>
   {% include "partials/footer.njk" %}
+  {% if applyUrl %}
+  <div class="apply-bar" data-apply-bar>
+    <span>{{ applyNote or "Spaces are limited" }}</span>
+    <a class="btn" href="{{ applyUrl }}">{{ applyLabel or "Apply" }}</a>
+  </div>
+  {% endif %}
+  <script src="https://tally.so/widgets/embed.js" async></script>
   <script src="/static/js/site.js" defer></script>
 </body>
 </html>
