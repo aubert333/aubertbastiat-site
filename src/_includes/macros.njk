@@ -1,0 +1,7 @@
+{# Responsive image: picture("aubert-portrait", [640,960,1400], "alt text", "(min-width: 960px) 45vw, 100vw") #}
+{% macro picture(name, widths, alt, sizes="100vw", eager=false, pos="") %}
+<img src="/static/img/{{ name }}-{{ widths[0] }}.webp"
+  srcset="{% for w in widths %}/static/img/{{ name }}-{{ w }}.webp {{ w }}w{% if not loop.last %}, {% endif %}{% endfor %}"
+  sizes="{{ sizes }}" alt="{{ alt }}" {% if pos %}style="object-position: {{ pos }}"{% endif %}
+  {% if eager %}fetchpriority="high"{% else %}loading="lazy" decoding="async"{% endif %}>
+{% endmacro %}

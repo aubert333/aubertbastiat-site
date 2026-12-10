@@ -1,0 +1,46 @@
+[
+  {
+    "key": "strongholdPrivate",
+    "name": "Stronghold Private",
+    "who": "For men",
+    "meta": "1:1 private mentorship · For men",
+    "url": "/stronghold-private",
+    "image": "dramatic-portrait", "widths": [640, 793], "pos": "55% 35%",
+    "alt": "Aubert Bastiat in a quiet, intense portrait",
+    "summary": "One-to-one mentorship for men carrying real responsibility, to heal what they inherited and lead their marriage, family, and work from integrity and grounded presence.",
+    "choose": "You are a man who wants private, personalized work, at your pace and with full discretion."
+  },
+  {
+    "key": "sacredReunion",
+    "name": "Sacred Reunion",
+    "who": "For women",
+    "meta": "1:1 private mentorship · For women",
+    "url": "/sacred-reunion",
+    "image": "heart-eyes-closed", "widths": [640, 960, 1600], "pos": "38% 30%",
+    "alt": "Aubert Bastiat with eyes closed and hand resting over his heart",
+    "summary": "One-to-one mentorship for accomplished, well-resourced women ready to soften out of survival, deepen into their feminine, and call in a sacred union partnership.",
+    "choose": "You are a woman who has led her life from strength and is ready to deepen into her feminine and call in sacred union."
+  },
+  {
+    "key": "stronghold",
+    "name": "The Stronghold",
+    "who": "For men",
+    "meta": "12-week group · For men",
+    "url": "/stronghold",
+    "image": "group-celebration", "widths": [640, 960, 1600], "pos": "50% 38%",
+    "alt": "Aubert celebrating with a group of men at an outdoor gathering",
+    "summary": "A brotherhood for men ready to reclaim integrity, heal the father and mother wounds, and lead their families with grounded, emotionally available love.",
+    "choose": "You are a man, father, or father-to-be who wants to do this work alongside a small circle of brothers."
+  },
+  {
+    "key": "marriage",
+    "name": "Marriage Architecture",
+    "who": "For couples",
+    "meta": "6–12 month private advisory · For couples",
+    "url": "/marriage-architecture",
+    "image": "couple", "widths": [640, 1179], "pos": "",
+    "alt": "A couple sharing a tender moment beneath the trees",
+    "summary": "A private partnership for couples who have built a lot, and want a marriage strong enough to hold the life they are creating together.",
+    "choose": "You and your partner want to build the marriage together, both of you in the room."
+  }
+]

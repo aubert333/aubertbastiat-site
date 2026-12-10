@@ -1,0 +1,60 @@
+<section class="section section--forest" aria-labelledby="newsletter-heading">
+  <div class="wrap split split--wide-left">
+    <div>
+      <p class="eyebrow">Letters from Aubert</p>
+      <h2 id="newsletter-heading" style="font-size: var(--step-3)">Weekly reflections on love, marriage, fatherhood, and the inner work beneath them.</h2>
+    </div>
+    <div>
+      <p class="muted">Insights I only share by email. Stay only as long as you find it useful.</p>
+      <form class="signup" action="{{ site.kitNewsletterForm }}" method="post">
+        <label class="sr-only" for="nl-name">First name</label>
+        <input id="nl-name" name="fields[first_name]" type="text" placeholder="First name" autocomplete="given-name">
+        <label class="sr-only" for="nl-email">Email</label>
+        <input id="nl-email" name="email_address" type="email" placeholder="Email address" autocomplete="email" required>
+        <button class="btn btn--light" type="submit">Subscribe</button>
+      </form>
+      <p class="form-note">No spam, ever. Unsubscribe anytime.</p>
+    </div>
+  </div>
+</section>
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a class="brand" href="/"><img src="/static/img/mark-inverse.svg" alt="" width="30" height="30"><span>{{ site.name }}</span></a>
+        <p style="max-width: 26em">Mentoring men, women, and couples at the crossroads of marriage, fatherhood, family, and purpose.</p>
+      </div>
+      <div>
+        <h4>Work With Me</h4>
+        <ul>
+          <li><a href="/stronghold#private">Stronghold Private · Men</a></li>
+          <li><a href="/sacred-reunion">Sacred Reunion · Women</a></li>
+          <li><a href="/stronghold">The Stronghold · Men's group</a></li>
+          <li><a href="/marriage-architecture">Marriage Architecture · Couples</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Explore</h4>
+        <ul>
+          <li><a href="/about">About</a></li>
+          <li><a href="/house-of-kaizen">My Story &amp; House of Kaizen</a></li>
+          <li><a href="/media-appearances">Media</a></li>
+          <li><a href="/contact">Invite Aubert to Speak</a></li>
+          <li><a href="/events">Events</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Begin Here</h4>
+        <ul>
+                    <li><a href="/free-guide">Free Guide</a></li>
+          <li><a href="/quiz">Root Pattern Diagnostic</a></li>
+          <li><a href="{{ site.instagram }}" rel="noopener">Instagram</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© {{ "" | year }} Aubert Bastiat. All rights reserved.</span>
+      <span>Select photography © Kimberly Mufferi · Coaching and mentorship, not psychotherapy or clinical treatment.</span>
+    </div>
+  </div>
+</footer>

@@ -1,0 +1,52 @@
+{
+  "name": "Aubert Bastiat",
+  "url": "https://www.aubertbastiat.com",
+  "tagline": "Heal at the root. Love at the highest.",
+  "description": "Aubert Bastiat mentors men, women, and couples at the crossroads of marriage, fatherhood, family, and purpose — through private mentorship, The Stronghold, and Marriage Architecture.",
+  "instagram": "https://www.instagram.com/aubertbastiat/",
+  "kitNewsletterForm": "https://app.kit.com/forms/9772753/subscriptions",
+  "apply": {
+    "sacredReunion": "https://tally.so/r/VpZLoM",
+    "stronghold": "https://tally.so/r/yXlPjX",
+    "marriage": "https://tally.so/r/OQADja",
+    "strongholdPrivate": "https://tally.so/r/OQA1vg"
+  },
+  "nav": [
+    {
+      "label": "About",
+      "url": "/about"
+    },
+    {
+      "label": "Work With Me",
+      "url": "/work-with-me"
+    },
+    {
+      "label": "For Men",
+      "url": "/work-with-me#men"
+    },
+    {
+      "label": "For Women",
+      "url": "/sacred-reunion"
+    },
+    {
+      "label": "For Couples",
+      "url": "/marriage-architecture"
+    },
+    {
+      "label": "Speaking & Media",
+      "url": "/contact"
+    },
+    {
+      "label": "Free Guide",
+      "url": "/free-guide"
+    }
+  ],
+  "featuredIn": [
+    "GQ",
+    "The Guardian",
+    "Yoga Journal",
+    "Wellness Force",
+    "Medium"
+  ],
+  "invite": "https://tally.so/r/yXlM00"
+}

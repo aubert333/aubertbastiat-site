@@ -1,0 +1,18 @@
+{# set tnames = [...] before including #}
+<div class="t-grid">
+  {% for n in tnames %}{% for t in testimonials.photos.concat(testimonials.spotlights) %}{% if t.name == n %}
+  <article class="t-card reveal">
+    <div class="t-card__head">
+      <img src="/static/img/{{ t.image }}.webp" alt="Portrait of {{ t.name }}" width="64" height="64" loading="lazy" decoding="async">
+      <div><p class="t-card__name">{{ t.name }}</p><p class="t-card__role">{{ t.role }}</p></div>
+    </div>
+    <blockquote>“{{ t.pull or tpulls[t.name] }}”</blockquote>
+    {% if t.full or t.paragraphs %}
+    <details class="story">
+      <summary><span class="more">Read the full story</span><span class="less">Close</span></summary>
+      <div class="story__body">{% for para in t.paragraphs %}<p>{{ para }}</p>{% endfor %}</div>
+    </details>
+    {% endif %}
+  </article>
+  {% endif %}{% endfor %}{% endfor %}
+</div>
