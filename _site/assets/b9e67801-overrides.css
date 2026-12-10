@@ -1,0 +1,7 @@
+/* Custom Styles */
+/* Fix: Wistia embeds sometimes fail to compute a height/width and render
+   at the browser's default iframe size (300x150) instead of filling their
+   responsive wrapper. Force the iframe to fill its container regardless. */
+.kjb-video-responsive{position:relative;}
+.kjb-video-responsive .wistia_embed{position:absolute;top:0;left:0;width:100%;height:100%;}
+.kjb-video-responsive .wistia_embed iframe{position:absolute !important;top:0 !important;left:0 !important;width:100% !important;height:100% !important;border:0;}

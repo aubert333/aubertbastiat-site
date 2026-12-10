@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /downloads/
+Disallow: /free-guide/thank-you
+Sitemap: https://www.aubertbastiat.com/sitemap.xml
