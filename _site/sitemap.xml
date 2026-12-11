@@ -1,9 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://www.aubertbastiat.com/sacred-reunion/</loc></url>
   <url><loc>https://www.aubertbastiat.com/contact/</loc></url>
   <url><loc>https://www.aubertbastiat.com/house-of-kaizen/</loc></url>
-  <url><loc>https://www.aubertbastiat.com/stronghold-private/</loc></url>
   <url><loc>https://www.aubertbastiat.com/</loc></url>
   <url><loc>https://www.aubertbastiat.com/about/</loc></url>
   <url><loc>https://www.aubertbastiat.com/quiz/</loc></url>
@@ -14,4 +12,6 @@
   <url><loc>https://www.aubertbastiat.com/marriage-architecture/</loc></url>
   <url><loc>https://www.aubertbastiat.com/work-with-me/</loc></url>
   <url><loc>https://www.aubertbastiat.com/media-appearances/</loc></url>
+  <url><loc>https://www.aubertbastiat.com/stronghold-private/</loc></url>
+  <url><loc>https://www.aubertbastiat.com/sacred-reunion/</loc></url>
 </urlset>
