@@ -1,23 +1,120 @@
 {
   "featured": [
-    {"show": "Here for the Truth", "title": "The Truth Shall Set You Free", "platform": "Apple Podcasts", "url": "https://podcasts.apple.com/us/podcast/ep-293-aubert-bastiat-the-truth-shall-set-you-free/id1570026970?i=1000762233117"},
-    {"show": "Wellness Force", "title": "The Wisdom of Trauma: How Suffering Illuminates Your Path of Purpose", "platform": "Wellness Force", "url": "https://wellnessforce.com/aubert-bastiat-the-wisdom-of-trauma/"},
-    {"show": "Podcast interview", "title": "The Journey From Atheism to God", "platform": "Apple Podcasts", "url": "https://podcasts.apple.com/us/podcast/59-aubert-bastiat-the-journey-from-atheism-to-god/id1081954148?i=1000580898843"},
-    {"show": "Podcast interview", "title": "How to Date and Be in Relationship With the Conscious Masculine", "platform": "Apple Podcasts", "url": "https://podcasts.apple.com/us/podcast/486-how-to-date-be-in-relationship-with-the/id1244644906?i=1000603139970"},
-    {"show": "Podcast interview", "title": "The Quest for Inner Strength and Spiritual Awakening", "platform": "Spotify", "url": "https://open.spotify.com/episode/65urzSY10jWoFjellOzaqZ"},
-    {"show": "Podcast interview", "title": "Are Men to Blame for All of the World's Problems?", "platform": "Spotify", "url": "https://open.spotify.com/episode/7rlNR3nJqfAXomjoT9TQIU"},
-    {"show": "Podcast interview", "title": "Dissolving Illusion and Denial to Embody the Divine Masculine", "platform": "Apple Podcasts", "url": "https://podcasts.apple.com/us/podcast/dissolving-illusion-denial-to-embody-the-divine/id1553091721?i=1000514365941"},
-    {"show": "Podcast interview", "title": "Trauma, Transformation and Sacred Masculinity", "platform": "Spotify", "url": "https://open.spotify.com/episode/1eNo57gvBlNs6NIgMgbD0G"},
-    {"show": "Rising Man", "title": "Unite the Sacred Sons", "platform": "Rising Man", "url": "https://risingman.org/episode-52-unite-the-sacred-sons-with-aubert-bastiat/"}
+    {
+      "show": "Here for the Truth",
+      "title": "The Truth Shall Set You Free",
+      "platform": "Apple Podcasts",
+      "url": "https://podcasts.apple.com/us/podcast/ep-293-aubert-bastiat-the-truth-shall-set-you-free/id1570026970?i=1000762233117"
+    },
+    {
+      "show": "Wellness + Wisdom with Josh Trent",
+      "title": "The Wisdom of Trauma: How Suffering Illuminates Your Path of Purpose",
+      "platform": "Wellness + Wisdom",
+      "url": "https://wellnessandwisdom.com/podcast/aubert-bastiat-the-wisdom-of-trauma/"
+    },
+    {
+      "show": "The Higher Self with Danny Morel",
+      "title": "The Journey From Atheism to God",
+      "platform": "Apple Podcasts",
+      "url": "https://podcasts.apple.com/us/podcast/59-aubert-bastiat-the-journey-from-atheism-to-god/id1081954148?i=1000580898843"
+    },
+    {
+      "show": "Highest Self Podcast with Sahara Rose",
+      "title": "How to Date and Be in Relationship With the Conscious Masculine",
+      "platform": "Apple Podcasts",
+      "url": "https://podcasts.apple.com/us/podcast/486-how-to-date-be-in-relationship-with-the/id1244644906?i=1000603139970"
+    },
+    {
+      "show": "Life Beyond The Game",
+      "title": "The Quest for Inner Strength and Spiritual Awakening",
+      "platform": "Spotify",
+      "url": "https://open.spotify.com/episode/65urzSY10jWoFjellOzaqZ"
+    },
+    {
+      "show": "The Deep Dive with Adam Roa",
+      "title": "Are Men to Blame for All of the World's Problems?",
+      "platform": "Spotify",
+      "url": "https://open.spotify.com/episode/7rlNR3nJqfAXomjoT9TQIU"
+    },
+    {
+      "show": "Alyson Charles",
+      "title": "Dissolving Illusion and Denial to Embody the Divine Masculine",
+      "platform": "Apple Podcasts",
+      "url": "https://podcasts.apple.com/us/podcast/dissolving-illusion-denial-to-embody-the-divine/id1553091721?i=1000514365941"
+    },
+    {
+      "show": "The Way Forward with Alec Zech",
+      "title": "Trauma, Transformation and Sacred Masculinity",
+      "platform": "Spotify",
+      "url": "https://open.spotify.com/episode/1eNo57gvBlNs6NIgMgbD0G"
+    },
+    {
+      "show": "Rising Man",
+      "title": "Unite the Sacred Sons",
+      "platform": "Rising Man",
+      "url": "https://risingman.org/episode-52-unite-the-sacred-sons-with-aubert-bastiat/"
+    }
   ],
   "more": [
-    {"show": "Sober Curious with Ruby Warrington", "title": "Sober Masculinity", "url": "https://podcasts.apple.com/us/podcast/sober-masculinity-with-aubert-bastiat/id1460377009?i=1000549959144"},
-    {"show": "Dear Family with Rachel Steinman", "title": "Stewarding a New Expression of Masculinity and Brotherhood", "url": "https://open.spotify.com/episode/4Eq5lOETSjioAaGqSzUCz6"},
-    {"show": "Leaders of Men with Nic Warner", "title": "Aubert Bastiat", "url": "https://open.spotify.com/episode/6y3NVzSG6pCLktSY5fs3h1"},
-    {"show": "Sacred Sons Podcast", "title": "Fatherhood Is Medicine", "url": "https://open.spotify.com/episode/3CLvSs9tFlxnAxTuctqBna"},
-    {"show": "Sacred Sons Podcast with Benjamin Brown", "title": "Masculine Alchemy", "url": "https://podcasts.apple.com/us/podcast/ssp-007-masculine-alchemy-with-benjamin-brown/id1482881607?i=1000458661628"},
-    {"show": "Rising Man with Jeddy Azuma", "title": "Brothers on a Mission", "url": "https://risingman.org/http-traffic-libsyn-com-therisingmanpodcast-episode-80-brothers-on-a-mission-with-sacred-sons/"},
-    {"show": "Brave Table with Neeta Bhushan", "title": "Becoming a Father and How to Make Peace With Your Past", "url": "https://podcasts.apple.com/us/podcast/60-becoming-a-father-sacred-sons-and-how-to-make/id1608226580?i=1000574870170"},
-    {"show": "Sacred Sons Podcast with Adam Jackson", "title": "Celebrating a Century with The Triad", "url": "https://podcasts.apple.com/us/podcast/ssp-100-celebrating-a-century-with-the-triad/id1482881607?i=1000567380725"}
+    {
+      "show": "Comeback Stories",
+      "title": "Finding Courage",
+      "url": "https://www.comebackstories.com/finding-courage/"
+    },
+    {
+      "show": "The Way Forward (video)",
+      "title": "Trauma, Transformation and Sacred Masculinity",
+      "url": "https://www.youtube.com/watch?v=fgvpHngxLOM"
+    },
+    {
+      "show": "Sober Curious with Ruby Warrington",
+      "title": "Sober Masculinity",
+      "url": "https://podcasts.apple.com/us/podcast/sober-masculinity-with-aubert-bastiat/id1460377009?i=1000549959144"
+    },
+    {
+      "show": "Dear Family with Rachel Steinman",
+      "title": "Stewarding a New Expression of Masculinity and Brotherhood",
+      "url": "https://open.spotify.com/episode/4Eq5lOETSjioAaGqSzUCz6"
+    },
+    {
+      "show": "Leaders of Men with Nic Warner",
+      "title": "Aubert Bastiat",
+      "url": "https://open.spotify.com/episode/6y3NVzSG6pCLktSY5fs3h1"
+    },
+    {
+      "show": "Sacred Sons Podcast",
+      "title": "Fatherhood Is Medicine",
+      "url": "https://open.spotify.com/episode/3CLvSs9tFlxnAxTuctqBna"
+    },
+    {
+      "show": "Sacred Sons Podcast with Benjamin Brown",
+      "title": "Masculine Alchemy",
+      "url": "https://podcasts.apple.com/us/podcast/ssp-007-masculine-alchemy-with-benjamin-brown/id1482881607?i=1000458661628"
+    },
+    {
+      "show": "Rising Man with Jeddy Azuma",
+      "title": "Brothers on a Mission",
+      "url": "https://risingman.org/http-traffic-libsyn-com-therisingmanpodcast-episode-80-brothers-on-a-mission-with-sacred-sons/"
+    },
+    {
+      "show": "Brave Table with Neeta Bhushan",
+      "title": "Becoming a Father and How to Make Peace With Your Past",
+      "url": "https://podcasts.apple.com/us/podcast/60-becoming-a-father-sacred-sons-and-how-to-make/id1608226580?i=1000574870170"
+    },
+    {
+      "show": "Sacred Sons Podcast with Adam Jackson",
+      "title": "Celebrating a Century with The Triad",
+      "url": "https://podcasts.apple.com/us/podcast/ssp-100-celebrating-a-century-with-the-triad/id1482881607?i=1000567380725"
+    },
+    {
+      "show": "Sacred Sons Podcast",
+      "title": "Journey to Convergence with The Triad",
+      "url": "https://www.listennotes.com/podcasts/sacred-sons-podcast/ssp-072-journey-to-eJAoan5PWuG/"
+    },
+    {
+      "show": "Sacred Sons Podcast",
+      "title": "Origins",
+      "url": "https://www.listennotes.com/podcasts/sacred-sons-podcast/ssp-001-origins-YoGCJKRZd-N/"
+    }
   ]
 }
