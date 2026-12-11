@@ -362,3 +362,11 @@ body.nav-open { overflow: hidden; }
 .apply-bar .btn { padding: .75rem 1.2rem; }
 @media (min-width: 900px) { .apply-bar { display: none; } }
 .footer-brand .brand__tag { color: var(--bronze-soft); }
+
+/* ---------- Support ---------- */
+.support-alert { margin-top: 2rem; padding: 1.2rem 1.4rem; border-left: 3px solid var(--forest); background: var(--ivory); }
+.support-alert p { margin: 0; }
+.support-list { list-style: none; padding: 0; margin: 1.4rem 0 0; display: grid; gap: 1px; background: var(--line); border: 1px solid var(--line); }
+.support-list li { background: var(--ivory); padding: 1.5rem 1.6rem; }
+.support-list li p { margin: 0 0 .5rem; }
+.support-list__title { font-family: var(--serif); font-size: var(--step-2); color: var(--ink); }
