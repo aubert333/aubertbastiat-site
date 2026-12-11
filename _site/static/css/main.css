@@ -103,9 +103,9 @@ h1 em, h2 em { color: var(--forest); }
 .site-header.is-scrolled { border-bottom-color: var(--line); }
 .site-header__inner { display: flex; align-items: center; justify-content: space-between; gap: 1.5rem; min-height: 76px; }
 .brand { display: inline-flex; align-items: center; gap: .85rem; text-decoration: none; color: var(--ink); }
-.brand img { width: 42px; height: 42px; flex: none; }
+.brand img { width: 46px; height: 46px; flex: none; }
 .brand__text { display: flex; flex-direction: column; line-height: 1; }
-.brand__name { font-family: var(--serif); font-size: clamp(1.55rem, 1.3rem + .6vw, 1.9rem); font-weight: 600; letter-spacing: .015em; }
+.brand__name { font-family: var(--serif); font-size: clamp(1.65rem, 1.4rem + .65vw, 2.05rem); font-weight: 600; letter-spacing: .015em; }
 .brand__tag { margin-top: .35rem; font-size: .6rem; font-weight: 600; letter-spacing: .22em; text-transform: uppercase; color: var(--bronze); }
 @media (max-width: 640px) { .brand img { width: 36px; height: 36px; } .brand__tag { display: none; } }
 .nav { display: none; }
