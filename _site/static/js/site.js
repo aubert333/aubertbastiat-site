@@ -17,6 +17,32 @@
     document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && menu.classList.contains('is-open')) toggle.click(); });
   }
 
+  // Desktop dropdowns: open on hover (mouse) or click/keyboard, close on Escape or outside click
+  var drops = document.querySelectorAll('[data-dropdown]');
+  var setOpen = function (item, open) {
+    var btn = item.querySelector('.nav__trigger'), panel = item.querySelector('.dropdown');
+    btn.setAttribute('aria-expanded', String(open)); panel.classList.toggle('is-open', open);
+  };
+  var closeAll = function (except) { drops.forEach(function (d) { if (d !== except) setOpen(d, false); }); };
+  var hoverable = window.matchMedia('(hover: hover) and (pointer: fine)').matches;
+  drops.forEach(function (item) {
+    var btn = item.querySelector('.nav__trigger'), t;
+    btn.addEventListener('click', function () {
+      var open = btn.getAttribute('aria-expanded') !== 'true'; closeAll(item); setOpen(item, open);
+    });
+    if (hoverable) {
+      item.addEventListener('mouseenter', function () { clearTimeout(t); closeAll(item); setOpen(item, true); });
+      item.addEventListener('mouseleave', function () { t = setTimeout(function () { setOpen(item, false); }, 180); });
+    }
+    item.addEventListener('focusout', function (e) { if (!item.contains(e.relatedTarget)) setOpen(item, false); });
+  });
+  document.addEventListener('click', function (e) { if (!e.target.closest('[data-dropdown]')) closeAll(); });
+  document.addEventListener('keydown', function (e) {
+    if (e.key !== 'Escape') return;
+    var open = document.querySelector('.nav__trigger[aria-expanded="true"]');
+    if (open) { closeAll(); open.focus(); }
+  });
+
   // Wistia videos load only when they come near the screen (keeps the page fast)
   var videos = document.querySelectorAll('[data-wistia]');
   var loadWistia = function (el) {
