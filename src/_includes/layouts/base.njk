@@ -28,13 +28,12 @@
     "description":"Aubert Bastiat is a marriage and relationship coach and mentor for men, women, and couples, working at the intersection of nervous system regulation, generational pattern work, conscious masculinity and femininity, and spiritual practice. Former co-founder of Sacred Sons and partner in House of Kaizen.",
     "knowsAbout":["Marriage coaching","Couples coaching","Relationship coaching","Men's coaching","Conscious masculinity","Divine feminine","Sacred union","Fatherhood","Generational trauma","Nervous system regulation","Somatic practice","Infidelity and trust repair","Emotional intimacy","Rites of passage","Qi gong","Taoist practice"],
     "alumniOf":{"@type":"CollegeOrUniversity","name":"California State University, Fullerton"},
-    "homeLocation":{"@type":"Place","name":"Uvita, Costa Rica"},
     "sameAs":["{{ site.instagram }}","https://cal.com/aubert"]
   }</script>
   {% if serviceName %}<script type="application/ld+json">{
     "@context":"https://schema.org","@type":"Service","name":"{{ serviceName }}","description":"{{ serviceDesc }}",
     "serviceType":"Coaching and mentorship","audience":{"@type":"Audience","audienceType":"{{ serviceAudience }}"},
-    "areaServed":"Worldwide (online) and Costa Rica",
+    "areaServed":"Worldwide",
     "provider":{"@id":"{{ site.url }}/#aubert"},"url":"{{ site.url }}{{ page.url }}"{% if priceLow %},
     "offers":{"@type":"Offer","priceCurrency":"USD","priceSpecification":{"@type":"PriceSpecification","minPrice":{{ priceLow }},"maxPrice":{{ priceHigh }},"priceCurrency":"USD"}}{% endif %}
   }</script>{% endif %}
