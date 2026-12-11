@@ -60,7 +60,7 @@
           if (next) { window.location.href = next; return; }
           var done = document.createElement('p');
           done.className = 'signup-done'; done.setAttribute('role', 'status');
-          done.innerHTML = '<strong>You’re in.</strong> Check your inbox for a welcome note from me.';
+          done.innerHTML = '<strong>You’re in.</strong> Check your inbox and confirm your email. Your free guide is waiting there.';
           form.replaceWith(done);
         });
     });
