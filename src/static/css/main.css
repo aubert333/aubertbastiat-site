@@ -173,7 +173,9 @@ body.nav-open { overflow: hidden; }
 .press__label { font-size: 0.72rem; font-weight: 600; letter-spacing: 0.18em; text-transform: uppercase; color: var(--muted); }
 .press__logo { width: auto; height: var(--h); opacity: .82; transition: opacity .2s var(--ease); }
 .press__logo:hover { opacity: 1; }
-@media (max-width: 640px) { .press__inner { gap: .9rem 1.1rem; } .press__logo { height: calc(var(--h) * .68); } }
+.press__break { display: none; }
+@media (max-width: 640px) { .press__inner { gap: .55rem 1.1rem; } .press__label { flex-basis: 100%; text-align: center; margin-bottom: .45rem; } .press__break { display: block; flex-basis: 100%; height: 0; } .press__logo { height: calc(var(--h) * .68); } }
+@media (max-width: 374px) { .press__inner { column-gap: .8rem; } .press__logo { height: calc(var(--h) * .6); } }
 .press__name { font-family: var(--serif); font-size: clamp(1.15rem, 1rem + .6vw, 1.5rem); font-weight: 600; color: rgba(37, 42, 39, 0.62); letter-spacing: 0.02em; }
 
 /* Media blocks --------------------------------------------------------------- */
