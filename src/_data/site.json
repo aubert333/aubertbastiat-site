@@ -65,6 +65,12 @@
       "h": 32
     },
     {
+      "name": "Wellness + Wisdom (formerly Wellness Force)",
+      "file": "wellness-wisdom.png",
+      "w": 895,
+      "h": 24
+    },
+    {
       "name": "Yoga Journal",
       "file": "yoga-journal.png",
       "w": 310,
@@ -81,12 +87,6 @@
       "file": "statesman.png",
       "w": 1302,
       "h": 17
-    },
-    {
-      "name": "Wellness + Wisdom (formerly Wellness Force)",
-      "file": "wellness-wisdom.png",
-      "w": 895,
-      "h": 24
     }
   ]
 }
