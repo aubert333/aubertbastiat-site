@@ -50,5 +50,43 @@
     "Wellness Force"
   ],
   "invite": "https://tally.so/r/yXlM00",
-  "contactForm": "https://tally.so/r/NqAl8O"
+  "contactForm": "https://tally.so/r/NqAl8O",
+  "pressLogos": [
+    {
+      "name": "GQ",
+      "file": "gq.png",
+      "w": 213,
+      "h": 38
+    },
+    {
+      "name": "The Guardian",
+      "file": "guardian.png",
+      "w": 371,
+      "h": 32
+    },
+    {
+      "name": "Wellness + Wisdom (formerly Wellness Force)",
+      "file": "wellness-wisdom.png",
+      "w": 895,
+      "h": 24
+    },
+    {
+      "name": "Yoga Journal",
+      "file": "yoga-journal.png",
+      "w": 310,
+      "h": 40
+    },
+    {
+      "name": "Kripalu",
+      "file": "kripalu.png",
+      "w": 403,
+      "h": 26
+    },
+    {
+      "name": "Austin American-Statesman",
+      "file": "statesman.png",
+      "w": 1302,
+      "h": 17
+    }
+  ]
 }

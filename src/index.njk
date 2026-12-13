@@ -27,7 +27,7 @@ description: "Aubert Bastiat is a marriage and relationship coach and mentor for
 <div class="press">
   <div class="wrap press__inner">
     <span class="press__label">As featured in</span>
-    {% for name in site.featuredIn %}<span class="press__name">{{ name }}</span>{% endfor %}
+    {% for p in site.pressLogos %}<img class="press__logo" src="/static/img/press/{{ p.file }}" alt="{{ p.name }}" width="{{ (p.w * p.h / 120) | round }}" height="{{ p.h }}" style="--h:{{ p.h }}px" loading="lazy">{% if loop.index == 3 %}<span class="press__break" aria-hidden="true"></span>{% endif %}{% endfor %}
   </div>
 </div>
 
