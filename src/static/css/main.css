@@ -169,8 +169,11 @@ body.nav-open { overflow: hidden; }
 
 /* Press strip ---------------------------------------------------------------- */
 .press { border-block: 1px solid var(--line); padding-block: 1.6rem; }
-.press__inner { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 1rem clamp(1.5rem, 5vw, 4rem); }
+.press__inner { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 1rem clamp(1.25rem, 3vw, 2.75rem); }
 .press__label { font-size: 0.72rem; font-weight: 600; letter-spacing: 0.18em; text-transform: uppercase; color: var(--muted); }
+.press__logo { width: auto; opacity: .82; transition: opacity .2s var(--ease); }
+.press__logo:hover { opacity: 1; }
+@media (max-width: 640px) { .press__logo { transform: scale(.85); } }
 .press__name { font-family: var(--serif); font-size: clamp(1.15rem, 1rem + .6vw, 1.5rem); font-weight: 600; color: rgba(37, 42, 39, 0.62); letter-spacing: 0.02em; }
 
 /* Media blocks --------------------------------------------------------------- */
