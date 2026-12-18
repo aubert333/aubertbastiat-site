@@ -12,7 +12,7 @@ permalink: /about/
     <div>
       <p class="eyebrow">About Aubert</p>
       <h1>God. Family. <em>Honor.</em></h1>
-      <p class="lede">You've built the business, the family, the life that looks perfect from the outside. I help you reconnect to your soul and build the marriage that feels right from the inside.</p>
+      <p class="lede">From a dark night of the soul to a rebuilt marriage: who I am, what shaped me, and why I do this work.</p>
       <div class="btn-row"><a class="btn" href="/work-with-me">Find Your Path</a><a class="text-link" href="/house-of-kaizen">Read my full story</a></div>
     </div>
     <figure class="hero__media" style="margin:0">
@@ -81,7 +81,7 @@ permalink: /about/
       <div class="reveal">
         <div class="part" style="text-align:left">
           <p class="part__num">Featured in</p>
-          <ul class="invite-list" style="margin:.6rem 0 1.2rem">{% for name in site.featuredIn %}<li>{{ name }}</li>{% endfor %}</ul>
+          <div class="about-press">{% for p in site.pressLogos %}<img class="press__logo" src="/static/img/press/{{ p.file }}" alt="{{ p.name }}" width="{{ (p.w * p.h / 120) | round }}" height="{{ p.h }}" style="--h:{{ p.h }}px" loading="lazy">{% endfor %}</div>
           <a class="text-link" href="/media-appearances">Podcasts &amp; media</a>
         </div>
       </div>

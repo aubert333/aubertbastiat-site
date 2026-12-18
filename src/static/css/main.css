@@ -405,3 +405,5 @@ body.nav-open { overflow: hidden; }
 .support-list li { background: var(--ivory); padding: 1.5rem 1.6rem; }
 .support-list li p { margin: 0 0 .5rem; }
 .support-list__title { font-family: var(--serif); font-size: var(--step-2); color: var(--ink); }
+.about-press { display: flex; flex-wrap: wrap; align-items: center; gap: 1.1rem 1.6rem; margin: 1rem 0 1.4rem; }
+.about-press .press__logo { height: calc(var(--h) * .8); }
